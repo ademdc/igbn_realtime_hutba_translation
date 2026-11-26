@@ -104,9 +104,9 @@ class AccountTest < ActiveSupport::TestCase
 
   test "free plan minutes count per calendar month" do
     account = accounts(:demo)
-    account.update!(trial_ends_at: 1.day.ago)
 
     travel_to Time.current.beginning_of_month + 10.days do
+      account.update!(trial_ends_at: 1.day.ago)
       account.speaker_sessions.create!(session_id: "last-month", started_at: 15.days.ago, ended_at: 15.days.ago, duration_seconds: 80 * 60)
       assert account.can_stream?
 
