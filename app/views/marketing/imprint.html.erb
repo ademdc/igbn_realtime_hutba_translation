@@ -4,20 +4,24 @@
   <div class="wrap">
     <h1><%= t("marketing.footer.imprint") %></h1>
 
-    <%# TODO: replace placeholders with the d.o.o. details before launch (required by § 5 DDG for German visitors) %>
+    <p>Hutba is a service of</p>
     <address>
-      [Company name] d.o.o.<br>
-      [Street and number]<br>
-      [Postcode] [City], Bosnia and Herzegovina
+      Everline d.o.o.<br>
+      (Everline društvo sa ograničenom odgovornošću)<br>
+      Hadželi 218<br>
+      Sarajevo, Bosnia and Herzegovina
     </address>
 
     <h2>Contact</h2>
-    <p>Email: <%= mail_to Rails.configuration.x.contact_email %></p>
+    <p>
+      Email: <%= mail_to Rails.configuration.x.contact_email %><br>
+      Phone: <a href="tel:+491605672837">+49 160 567 28 37</a>
+    </p>
 
     <h2>Register</h2>
-    <p>[Court register / JIB / ID number]</p>
-
-    <h2>Managing director</h2>
-    <p>[Name]</p>
+    <p>
+      Registration number (MBS): 65-01-0536-22<br>
+      Identification number (JIB): 4203057970009
+    </p>
   </div>
 </section>
