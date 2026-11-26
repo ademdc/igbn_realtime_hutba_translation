@@ -14,7 +14,7 @@ class SignupTest < ActionDispatch::IntegrationTest
     get "/de/signup"
     assert_response :success
 
-    assert_enqueued_emails 1 do
+    assert_enqueued_emails 2 do
       post "/de/signup", params: valid_params
     end
 

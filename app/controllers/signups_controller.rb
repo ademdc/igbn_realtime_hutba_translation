@@ -9,6 +9,7 @@ class SignupsController < MarketingController
     if @signup.save
       session.delete(:attribution)
       AccountMailer.with(user: @signup.user).welcome.deliver_later
+      AdminMailer.with(account: @signup.account, user: @signup.user, locale: "en").account_created.deliver_later
       # Session cookies are per host, so hand over to the new subdomain with a short-lived token
       redirect_to @signup.account.url("/session/#{@signup.user.generate_token_for(:handover)}?welcome=1"), allow_other_host: true
     else

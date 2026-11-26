@@ -1,0 +1,10 @@
+<%= @account.name %> just signed up.
+
+Address: <%= @account.url("/") %>
+Place: <%= [@account.city, @account.country].compact_blank.join(", ").presence || "not given" %>
+Khutbah language: <%= Language::SOURCES.dig(@account.source_language, :name) || @account.source_language %>
+Contact: <%= @user.name %>, <%= @user.email %>
+Found us via: <%= @account.attribution_summary.presence || "not given" %>
+Trial until: <%= @account.trial_ends_at&.to_date %>
+
+<%= AppDomain.marketing_url("/admin/accounts/#{@account.id}") %>
