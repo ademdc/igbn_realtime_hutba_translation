@@ -33,12 +33,12 @@ tr:
     how:
       title: Nasıl çalışır
       steps:
-      - title: İmam yayını başlatır
-        text: Minberin yanında bir telefon veya dizüstü bilgisayar yeterlidir. „Başlat“a dokunur ve her zamanki gibi konuşur.
-      - title: Hutba anında tercüme eder
-        text: Her cümle birkaç saniye içinde cemaatinizin seçtiği dillere tercüme edilir.
+      - title: Yayın başlatılır
+        text: "Minberin yanında bir telefon veya dizüstü bilgisayar yeterlidir. „Başlat“a bir dokunuş, ardından hutbe her zamanki gibi okunur."
       - title: Cemaat QR kodu tarar
         text: Girişte her dil için bir QR kodu olan bir afiş asılıdır. Tarayın ve okuyun – uygulama ve kayıt gerekmez.
+      - title: Hutba anında tercüme eder
+        text: Her cümle birkaç saniye içinde cemaatinizin seçtiği dillere tercüme edilir.
     benefits:
       title: Ofis için değil, cami için yapıldı
       items:
@@ -119,5 +119,5 @@ tr:
       text: Tercümeyi bir televizyon veya projeksiyonda büyük harflerle gösterin – namaz salonunun önünde, kadınlar bölümünde veya girişte. Böylece telefonu olmayan herkes de takip edebilir.
       points:
       - Tarayıcılı her TV, Chromecast veya HDMI ile bir dizüstü bilgisayar
-      - Yan yana üç dile kadar
+      - Aynı ekranda art arda üç dile kadar
       - Telefondan takip için QR kodu ile

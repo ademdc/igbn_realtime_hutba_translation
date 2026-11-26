@@ -33,12 +33,12 @@ en:
     how:
       title: How it works
       steps:
-      - title: The imam starts the broadcast
-        text: A phone or laptop at the minbar is enough. Tap “Start” and speak as usual.
-      - title: Hutba translates in real time
-        text: Every sentence is translated within seconds into the languages your congregation has chosen.
+      - title: The broadcast is started
+        text: "A phone or laptop at the minbar is enough. One tap on “Start”, then the khutbah is given as usual."
       - title: The congregation scans the QR code
         text: A poster at the entrance has one QR code per language. Scan and read along – no app, no sign-up.
+      - title: Hutba translates in real time
+        text: Every sentence is translated within seconds into the languages your congregation has chosen.
     benefits:
       title: Made for the mosque, not the office
       items:
@@ -119,5 +119,5 @@ en:
       text: Show the translation in large letters on a TV or projector – at the front of the prayer hall, in the women's section or in the entrance. Everyone can read along, even without a phone.
       points:
       - Any TV with a browser, Chromecast or a laptop over HDMI
-      - Up to three languages side by side
+      - Up to three languages one after the other on the same screen
       - With a QR code to read along on your phone

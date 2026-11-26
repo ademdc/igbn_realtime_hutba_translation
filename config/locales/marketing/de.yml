@@ -33,12 +33,12 @@ de:
     how:
       title: So funktioniert's
       steps:
-      - title: Der Imam startet die Übertragung
+      - title: Die Übertragung wird gestartet
         text: Ein Handy oder Laptop am Minbar genügt. Ein Tipp auf „Start“, dann wird ganz normal gesprochen.
-      - title: Hutba übersetzt in Echtzeit
-        text: Jeder Satz wird nach wenigen Sekunden in die Sprachen übersetzt, die Ihre Gemeinde gewählt hat.
       - title: Die Gemeinde scannt den QR-Code
         text: Am Eingang hängt ein Plakat mit einem QR-Code pro Sprache. Scannen, mitlesen – ohne App und ohne Anmeldung.
+      - title: Hutba übersetzt in Echtzeit
+        text: Jeder Satz wird nach wenigen Sekunden in die Sprachen übersetzt, die Ihre Gemeinde gewählt hat.
     benefits:
       title: Gemacht für die Moschee, nicht fürs Büro
       items:
@@ -119,5 +119,5 @@ de:
       text: Zeigen Sie die Übersetzung groß auf einem Fernseher oder Beamer – vorne im Gebetsraum, im Frauenbereich oder im Vorraum. So liest jeder mit, auch ohne Handy.
       points:
       - Jeder Fernseher mit Browser, Chromecast oder ein Laptop per HDMI
-      - Bis zu drei Sprachen nebeneinander
+      - Bis zu drei Sprachen nacheinander auf demselben Bildschirm
       - Mit QR-Code zum Mitlesen auf dem Handy

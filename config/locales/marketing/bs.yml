@@ -33,12 +33,12 @@ bs:
     how:
       title: Kako radi
       steps:
-      - title: Imam pokrene prenos
+      - title: Prenos se pokreće
         text: Dovoljan je mobitel ili laptop kod mimbera. Jedan dodir na „Start“ i govori se kao i obično.
-      - title: Hutba prevodi u stvarnom vremenu
-        text: Svaka rečenica se za nekoliko sekundi prevodi na jezike koje je džemat odabrao.
       - title: Džemat skenira QR kod
         text: Na ulazu visi plakat s QR kodom za svaki jezik. Skenirate i čitate – bez aplikacije i bez registracije.
+      - title: Hutba prevodi u stvarnom vremenu
+        text: Svaka rečenica se za nekoliko sekundi prevodi na jezike koje je džemat odabrao.
     benefits:
       title: Napravljeno za džamiju, ne za kancelariju
       items:
@@ -60,7 +60,7 @@ bs:
       - Do 3 sata prenosa sedmično
       - Neograničen broj slušalaca
       - Vlastita adresa, npr. vas-dzemat.hutba.app
-      - QR plakati za printanje
+      - QR kodovi za printanje
       addon: 'Dodatni jezik: +5 € mjesečno'
       cta: Isprobajte besplatno
       note: 'Nakon probnog perioda vi odlučujete. Ništa se ne produžava bez uplate.'
@@ -73,7 +73,7 @@ bs:
         - '60 minuta prenosa mjesečno'
         - '1 jezik prevoda'
         - 'Neograničen broj slušalaca'
-        - 'QR plakati za printanje'
+        - 'QR kodovi za printanje'
         note: 'Počinje sam nakon probnog perioda – bez plaćanja, bez otkazivanja.'
         cta: 'Počnite besplatno'
     faq:
@@ -119,5 +119,5 @@ bs:
       text: Prikažite prevod velikim slovima na televizoru ili projektoru – ispred u džamiji, u ženskom dijelu ili u predvorju. Tako svi mogu čitati, i bez mobitela.
       points:
       - Bilo koji TV s preglednikom, Chromecast ili laptop preko HDMI
-      - Do tri jezika jedan pored drugog
+      - Do tri jezika jedan za drugim na istom ekranu
       - S QR kodom za čitanje na mobitelu

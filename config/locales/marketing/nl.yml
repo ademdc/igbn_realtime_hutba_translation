@@ -33,12 +33,12 @@ nl:
     how:
       title: Zo werkt het
       steps:
-      - title: De imam start de uitzending
-        text: Een telefoon of laptop bij de minbar is genoeg. Eén tik op „Start” en hij spreekt zoals altijd.
-      - title: Hutba vertaalt in realtime
-        text: Elke zin wordt binnen enkele seconden vertaald in de talen die uw gemeenschap heeft gekozen.
+      - title: De uitzending wordt gestart
+        text: "Een telefoon of laptop bij de minbar is genoeg. Eén tik op „Start” en er wordt gewoon gesproken zoals altijd."
       - title: De gemeenschap scant de QR-code
         text: Bij de ingang hangt een poster met een QR-code per taal. Scannen en meelezen – zonder app en zonder account.
+      - title: Hutba vertaalt in realtime
+        text: Elke zin wordt binnen enkele seconden vertaald in de talen die uw gemeenschap heeft gekozen.
     benefits:
       title: Gemaakt voor de moskee, niet voor kantoor
       items:
@@ -119,5 +119,5 @@ nl:
       text: Toon de vertaling groot op een tv of beamer – voorin de gebedsruimte, in de vrouwenruimte of in de hal. Zo leest iedereen mee, ook zonder telefoon.
       points:
       - Elke tv met browser, Chromecast of een laptop via HDMI
-      - Tot drie talen naast elkaar
+      - Tot drie talen na elkaar op hetzelfde scherm
       - Met een QR-code om mee te lezen op de telefoon

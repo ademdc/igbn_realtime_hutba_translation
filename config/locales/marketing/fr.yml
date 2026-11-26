@@ -33,12 +33,12 @@ fr:
     how:
       title: Fonctionnement
       steps:
-      - title: L'imam lance la diffusion
-        text: Un téléphone ou un ordinateur portable près du minbar suffit. Il appuie sur « Démarrer » et parle normalement.
-      - title: Hutba traduit en temps réel
-        text: Chaque phrase est traduite en quelques secondes dans les langues choisies par votre communauté.
+      - title: La diffusion est lancée
+        text: "Un téléphone ou un ordinateur portable près du minbar suffit. Un appui sur « Démarrer », puis la khutba se déroule normalement."
       - title: Les fidèles scannent le QR code
         text: À l'entrée, une affiche présente un QR code par langue. On scanne et on lit – sans application ni inscription.
+      - title: Hutba traduit en temps réel
+        text: Chaque phrase est traduite en quelques secondes dans les langues choisies par votre communauté.
     benefits:
       title: Conçu pour la mosquée, pas pour le bureau
       items:
@@ -119,5 +119,5 @@ fr:
       text: Affichez la traduction en grand sur une télévision ou un projecteur – devant la salle de prière, dans l'espace des femmes ou à l'entrée. Tout le monde peut suivre, même sans téléphone.
       points:
       - N'importe quelle TV avec navigateur, Chromecast ou un ordinateur en HDMI
-      - Jusqu'à trois langues côte à côte
+      - Jusqu'à trois langues l'une après l'autre sur le même écran
       - Avec un QR code pour suivre sur le téléphone
