@@ -23,6 +23,7 @@ class MarketingTest < ActionDispatch::IntegrationTest
     MarketingController::LOCALES.each do |locale|
       get "/#{locale}/impressum"
       assert_response :success
+      assert_select ".site-footer a[href=?]", "mailto:info@everline.io", "info@everline.io"
       assert_select "h2", I18n.t("marketing.imprint.director", locale: locale)
       get "/#{locale}/privacy"
       assert_response :success

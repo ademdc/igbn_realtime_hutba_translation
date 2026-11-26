@@ -62,7 +62,7 @@
           <%= link_to t("marketing.nav.blog"), blog_path(locale: I18n.locale) %>
           <%= link_to t("marketing.footer.imprint"), marketing_imprint_path(locale: I18n.locale) %>
           <%= link_to t("marketing.footer.privacy"), marketing_privacy_path(locale: I18n.locale) %>
-          <%= mail_to Rails.configuration.x.contact_email, t("marketing.footer.contact") %>
+          <%= mail_to "info@everline.io" %>
         </nav>
       </div>
     </footer>
