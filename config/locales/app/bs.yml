@@ -160,12 +160,12 @@ bs:
       back: Nazad na pregled
     signup:
       title: Prijavite džemat
-      lead: Spremno za nekoliko minuta. 30 dana besplatno, a onda vi odlučujete.
+      lead: Spremno za nekoliko minuta. 1 sat prenosa mjesečno je uvijek besplatan.
       facts:
       - Bez kreditne kartice
       - Vlastita adresa za vaš džemat
       - QR plakat za printanje uključen
-      - Do 3 sata prenosa sedmično
+      - Više sati i jezika možete dodati bilo kada
       mosque: Vaš džemat
       you: Vaš pristup
       fields:

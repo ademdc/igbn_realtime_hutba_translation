@@ -160,12 +160,12 @@ fr:
       back: Retour à l'aperçu
     signup:
       title: Inscrire votre mosquée
-      lead: Prêt en quelques minutes. Gratuit pendant 30 jours, ensuite vous décidez.
+      lead: Prêt en quelques minutes. 1 heure de diffusion par mois est toujours gratuite.
       facts:
       - Sans carte bancaire
       - Une adresse propre à votre communauté
       - Affiche QR à imprimer incluse
-      - Jusqu'à 3 heures de diffusion par semaine
+      - Passez à plus d'heures et de langues à tout moment
       mosque: Votre mosquée
       you: Votre accès
       fields:

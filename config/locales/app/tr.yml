@@ -160,12 +160,12 @@ tr:
       back: Genel bakışa dön
     signup:
       title: Caminizi kaydedin
-      lead: Birkaç dakikada hazır. 30 gün ücretsiz, sonra siz karar verirsiniz.
+      lead: Birkaç dakikada hazır. Ayda 1 saat yayın her zaman ücretsiz.
       facts:
       - Kredi kartı gerekmez
       - Cemaatinize özel adres
       - Yazdırılabilir QR afişi dahil
-      - Haftada 3 saate kadar yayın
+      - İstediğiniz zaman daha fazla saat ve dile geçin
       mosque: Caminiz
       you: Girişiniz
       fields:
