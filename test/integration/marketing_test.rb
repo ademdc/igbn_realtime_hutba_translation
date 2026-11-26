@@ -20,10 +20,14 @@ class MarketingTest < ActionDispatch::IntegrationTest
   end
 
   test "legal pages render" do
-    get "/de/impressum"
-    assert_response :success
-    get "/en/privacy"
-    assert_response :success
+    MarketingController::LOCALES.each do |locale|
+      get "/#{locale}/impressum"
+      assert_response :success
+      assert_select "h2", I18n.t("marketing.imprint.director", locale: locale)
+      get "/#{locale}/privacy"
+      assert_response :success
+      assert_select "html[lang=#{locale}] .legal h2", minimum: 10
+    end
   end
 
   test "www also serves the marketing site" do

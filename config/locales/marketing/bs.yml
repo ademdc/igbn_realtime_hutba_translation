@@ -99,6 +99,16 @@ bs:
       empty: 'Još nema članaka na ovom jeziku.'
       back: '← Svi članci'
       cta_text: 'Isprobajte u svom džematu – postavljanje traje deset minuta.'
+    imprint:
+      provider: "Pružalac usluge"
+      country: "Bosna i Hercegovina"
+      contact: "Kontakt"
+      email: "E-mail"
+      phone: "Telefon"
+      director: "Direktorica"
+      register: "Registracija"
+      mbs: "Matični broj subjekta (MBS)"
+      jib: "Identifikacioni broj (JIB)"
     footer:
       tagline: Prevod hutbe uživo za džemate širom Evrope.
       imprint: Impressum

@@ -99,6 +99,16 @@ tr:
       empty: 'Bu dilde henüz makale yok.'
       back: '← Tüm makaleler'
       cta_text: 'Caminizde deneyin – kurulum on dakika sürer.'
+    imprint:
+      provider: "Hizmet sağlayıcı"
+      country: "Bosna-Hersek"
+      contact: "İletişim"
+      email: "E-posta"
+      phone: "Telefon"
+      director: "Genel müdür"
+      register: "Sicil kaydı"
+      mbs: "Sicil numarası (MBS)"
+      jib: "Kimlik numarası (JIB)"
     footer:
       tagline: Avrupa'daki cami cemaatleri için canlı hutbe tercümesi.
       imprint: Künye

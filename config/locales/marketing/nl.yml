@@ -99,6 +99,16 @@ nl:
       empty: 'Nog geen artikelen in deze taal.'
       back: '← Alle artikelen'
       cta_text: 'Probeer het in uw moskee – instellen duurt tien minuten.'
+    imprint:
+      provider: "Aanbieder"
+      country: "Bosnië en Herzegovina"
+      contact: "Contact"
+      email: "E-mail"
+      phone: "Telefoon"
+      director: "Directeur"
+      register: "Registratie"
+      mbs: "Registratienummer (MBS)"
+      jib: "Identificatienummer (JIB)"
     footer:
       tagline: Live vertaling van de khutba voor moskeegemeenschappen in Europa.
       imprint: Colofon

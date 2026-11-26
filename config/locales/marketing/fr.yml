@@ -99,6 +99,16 @@ fr:
       empty: 'Pas encore d''articles dans cette langue.'
       back: '← Tous les articles'
       cta_text: 'Essayez-le dans votre mosquée – l''installation prend dix minutes.'
+    imprint:
+      provider: "Éditeur"
+      country: "Bosnie-Herzégovine"
+      contact: "Contact"
+      email: "E-mail"
+      phone: "Téléphone"
+      director: "Directrice générale"
+      register: "Immatriculation"
+      mbs: "Numéro d'immatriculation (MBS)"
+      jib: "Numéro d'identification (JIB)"
     footer:
       tagline: Traduction de la khutba en direct pour les mosquées en Europe.
       imprint: Mentions légales

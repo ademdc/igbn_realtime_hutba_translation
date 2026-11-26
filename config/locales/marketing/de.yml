@@ -99,6 +99,16 @@ de:
       empty: 'Noch keine Artikel in dieser Sprache.'
       back: '← Alle Artikel'
       cta_text: 'Probieren Sie es in Ihrer Moschee aus – die Einrichtung dauert zehn Minuten.'
+    imprint:
+      provider: "Anbieter"
+      country: "Bosnien und Herzegowina"
+      contact: "Kontakt"
+      email: "E-Mail"
+      phone: "Telefon"
+      director: "Geschäftsführerin"
+      register: "Registereintrag"
+      mbs: "Registernummer (MBS)"
+      jib: "Identifikationsnummer (JIB)"
     footer:
       tagline: Live-Übersetzung der Hutba für Moscheegemeinden in Europa.
       imprint: Impressum

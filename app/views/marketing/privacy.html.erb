@@ -4,47 +4,7 @@
   <div class="wrap">
     <h1><%= t("marketing.footer.privacy") %></h1>
 
-    <p>This policy explains which personal data Hutba processes, why, and what rights you have under the EU General Data Protection Regulation (GDPR).</p>
-
-    <h2>Controller</h2>
-    <address>
-      Everline d.o.o.<br>
-      Hadželi 218<br>
-      Sarajevo, Bosnia and Herzegovina<br>
-      Email: <%= mail_to "info@everline.io" %>
-    </address>
-
-    <h2>Live translation</h2>
-    <p>During a broadcast, the imam's audio is sent to our speech recognition and translation provider (Soniox) and the translated text is shown to listeners. Neither audio nor text is recorded or stored by us. Legal basis: performance of our contract with the mosque (Art. 6(1)(b) GDPR).</p>
-
-    <h2>Listeners</h2>
-    <p>Listeners do not create an account and are not asked for any personal data. We store anonymous connection statistics (time, language, duration) to show mosques how many people read along. Your IP address is processed only to deliver the page and is not stored by us.</p>
-
-    <h2>Mosque accounts</h2>
-    <p>For mosque accounts we store the mosque name, contact person, email address, password (encrypted) and the billing details needed to provide the service and issue invoices. Legal basis: Art. 6(1)(b) GDPR, and for invoices our legal obligation to keep accounting records (Art. 6(1)(c) GDPR).</p>
-    <p>When a mosque signs up we also store how it found us: the optional answer from the signup form, the campaign tag of the link it came through (e.g. a flyer QR code) and the name of the website it came from. These are kept in the session cookie until signup and are not shared with anyone. Legal basis: our legitimate interest in knowing which of our outreach works (Art. 6(1)(f) GDPR).</p>
-
-    <h2>Payments</h2>
-    <p>Card payments are processed by Monri Payments. Card details are entered on Monri's page and never reach our servers; we only receive the result of the payment. For bank transfers we store the amount, the payment reference and the date the payment arrived.</p>
-
-    <h2>Emails</h2>
-    <p>We send emails needed for the service, such as signup confirmation, password resets, invitations and payment confirmations. They are delivered through an email delivery provider. We do not send newsletters.</p>
-
-    <h2>Hosting</h2>
-    <p>The app and its database are hosted by Fly.io in a data centre in Frankfurt, Germany.</p>
-
-    <h2>Recipients</h2>
-    <p>We use the following service providers, each bound by a data processing agreement: Fly.io (hosting), Soniox (speech recognition and translation), Monri Payments (card payments) and our email delivery provider. Some of them are based in the United States; transfers rely on the EU–US Data Privacy Framework or the EU standard contractual clauses. We do not sell data or share it for advertising.</p>
-
-    <h2>How long we keep data</h2>
-    <p>Account data is kept as long as the account exists and deleted within 30 days after the mosque closes it. Invoices and payment records are kept for as long as accounting law requires (up to 10 years). Anonymous listener statistics have no personal reference.</p>
-
-    <h2>Cookies</h2>
-    <p>We only use a technically necessary session cookie. There is no tracking across websites, no analytics service and no advertising cookies, so we do not ask for cookie consent.</p>
-
-    <h2>Your rights</h2>
-    <p>You have the right to access, correct and delete your data, to restrict or object to its processing, and to receive it in a portable format. Write to <%= mail_to "info@everline.io" %>. You may also lodge a complaint with a data protection supervisory authority, for example the one in the German state where you live.</p>
-
-    <p class="muted">Last updated: November 2026</p>
+    <%# The policy text lives in one partial per language, see marketing/privacy/ %>
+    <%= render "marketing/privacy/#{I18n.locale}" %>
   </div>
 </section>

@@ -4,27 +4,27 @@
   <div class="wrap">
     <h1><%= t("marketing.footer.imprint") %></h1>
 
-    <p>Hutba is a service of</p>
+    <h2><%= t("marketing.imprint.provider") %></h2>
     <address>
       Everline d.o.o.<br>
       (Everline društvo sa ograničenom odgovornošću)<br>
       Hadželi 218<br>
-      Sarajevo, Bosnia and Herzegovina
+      Sarajevo, <%= t("marketing.imprint.country") %>
     </address>
 
-    <h2>Contact</h2>
+    <h2><%= t("marketing.imprint.contact") %></h2>
     <p>
-      Email: <%= mail_to "info@everline.io" %><br>
-      Phone: <a href="tel:+491605672837">+49 160 567 28 37</a>
+      <%= t("marketing.imprint.email") %>: <%= mail_to "info@everline.io" %><br>
+      <%= t("marketing.imprint.phone") %>: <a href="tel:+491605672837">+49 160 567 28 37</a>
     </p>
 
-    <h2>Managing director</h2>
+    <h2><%= t("marketing.imprint.director") %></h2>
     <p>Samra Hodžić</p>
 
-    <h2>Register</h2>
+    <h2><%= t("marketing.imprint.register") %></h2>
     <p>
-      Registration number (MBS): 65-01-0536-22<br>
-      Identification number (JIB): 4203057970009
+      <%= t("marketing.imprint.mbs") %>: 65-01-0536-22<br>
+      <%= t("marketing.imprint.jib") %>: 4203057970009
     </p>
   </div>
 </section>

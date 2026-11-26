@@ -99,6 +99,16 @@ en:
       empty: 'No articles in this language yet.'
       back: '← All articles'
       cta_text: 'Try it in your mosque – setting up takes ten minutes.'
+    imprint:
+      provider: "Provider"
+      country: "Bosnia and Herzegovina"
+      contact: "Contact"
+      email: "Email"
+      phone: "Phone"
+      director: "Managing director"
+      register: "Register"
+      mbs: "Registration number (MBS)"
+      jib: "Identification number (JIB)"
     footer:
       tagline: Live khutbah translation for mosque communities in Europe.
       imprint: Legal notice
