@@ -27,6 +27,9 @@ class MarketingTest < ActionDispatch::IntegrationTest
       get "/#{locale}/privacy"
       assert_response :success
       assert_select "html[lang=#{locale}] .legal h2", minimum: 10
+      get "/#{locale}/terms"
+      assert_response :success
+      assert_select "html[lang=#{locale}] .legal h2", minimum: 12
     end
   end
 
